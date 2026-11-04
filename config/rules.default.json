@@ -1,0 +1,19 @@
+{
+  "severityWeights": {
+    "blocker": 10,
+    "critical": 5,
+    "major": 2,
+    "minor": 1
+  },
+  "rules": {
+    "domain-model/no-access-rules": { "enabled": true, "severity": "critical" },
+    "domain-model/no-delete-behavior": { "enabled": true, "severity": "major" },
+    "domain-model/missing-validation": { "enabled": true, "severity": "minor" },
+    "microflows/missing-error-handling": { "enabled": true, "severity": "critical" },
+    "microflows/dead-activities": { "enabled": true, "severity": "major" },
+    "microflows/excessive-complexity": { "enabled": true, "severity": "major", "maxActivities": 40 },
+    "microflows/unbatched-loops": { "enabled": true, "severity": "major" },
+    "pages-widgets/naming-convention": { "enabled": true, "severity": "minor" },
+    "pages-widgets/deprecated-widgets": { "enabled": true, "severity": "major" }
+  }
+}

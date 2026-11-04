@@ -1,0 +1,14 @@
+{
+  "name": "mendix-quality-agent",
+  "version": "0.1.0",
+  "description": "Local, offline quality/architecture scanner for Mendix apps - wraps Studio Pro's own mx CLI to produce SonarQube-style scores and reports from domain model, microflow, and page checks.",
+  "type": "module",
+  "scripts": {
+    "scan": "node scripts/scan.js",
+    "ui": "node ui/server.js",
+    "test": "node --test test/"
+  },
+  "dependencies": {
+    "express": "^4.21.0"
+  }
+}

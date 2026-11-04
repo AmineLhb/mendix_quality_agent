@@ -1,0 +1,121 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mendix Quality Agent</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-icon">MQ</div>
+        <div class="brand-name">Mendix<br><strong>Quality Agent</strong></div>
+      </div>
+      <nav>
+        <div class="side-nav-label">Overview</div>
+        <button class="side-nav-item active" data-view="dashboard" type="button">
+          <span class="side-nav-icon" id="navIconDashboard"></span> Dashboard
+        </button>
+        <button class="side-nav-item" data-view="analytics" type="button">
+          <span class="side-nav-icon" id="navIconAnalytics"></span> Analytics
+        </button>
+      </nav>
+      <nav>
+        <div class="side-nav-label">Workspace</div>
+        <button class="side-nav-item" data-view="projects" type="button">
+          <span class="side-nav-icon" id="navIconProjects"></span> Projects
+        </button>
+      </nav>
+    </aside>
+
+    <div class="main">
+      <div class="topbar">
+        <div>
+          <p class="eyebrow" id="topbarEyebrow">Portfolio</p>
+          <h1 id="topbarTitle">Dashboard</h1>
+        </div>
+        <div id="topbarActions" style="display:flex; gap:0.5rem;">
+          <button id="scanAllBtn" class="btn-plain">Scan All</button>
+          <button id="addProjectBtn" class="btn btn-teal">+ Add Project</button>
+        </div>
+      </div>
+
+      <main id="app">
+        <section id="dashboardView" class="dashboard-view"></section>
+        <section id="analyticsView" class="dashboard-view hidden"></section>
+
+        <section id="projectsView" class="hidden">
+          <section class="panel">
+            <div class="panel-head">
+              <h2>Registered apps</h2>
+              <span class="muted" id="projectCount"></span>
+            </div>
+            <div id="projectList" class="project-list"></div>
+          </section>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <div id="browseModal" class="confirm-overlay hidden">
+    <div class="confirm-modal">
+      <h3>Choose a .mpr file</h3>
+      <div id="quickAccess" class="quick-access"></div>
+      <div class="path-bar">
+        <input id="pathInput" type="text" placeholder="Type or paste a folder or .mpr path, e.g. D:\Projects\MyApp">
+        <button id="pathGoBtn" class="btn-plain btn-sm">Go</button>
+      </div>
+      <div id="breadcrumb" class="breadcrumb"></div>
+      <div id="entries" class="entries"></div>
+      <div class="stacked-form">
+        <label>Display name
+          <input id="displayNameInput" type="text" placeholder="My App">
+        </label>
+        <div id="selectedPath" class="selected-path"></div>
+      </div>
+      <div class="confirm-actions">
+        <button id="cancelBrowse" class="btn-plain">Cancel</button>
+        <button id="confirmAdd" class="btn btn-teal" disabled>Add Project</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="scanModal" class="confirm-overlay hidden">
+    <div class="confirm-modal wide">
+      <h3 id="scanTitle">Scanning...</h3>
+      <div id="terminalPanel" class="terminal-panel">
+        <div class="terminal-titlebar">
+          <span class="dot dot-red"></span>
+          <span class="dot dot-amber"></span>
+          <span class="dot dot-green"></span>
+          <span class="terminal-title">mx check</span>
+          <button id="cancelScanBtn" class="btn-icon cancel-scan-btn" title="Cancel scan" aria-label="Cancel scan" hidden></button>
+          <span id="resultBadge" class="result-badge running">RUNNING</span>
+        </div>
+        <pre id="scanLog" class="log"></pre>
+      </div>
+      <div id="reportFrame" class="report-frame"></div>
+      <div class="confirm-actions">
+        <button id="closeScan" class="btn btn-teal">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="confirmDialog" class="confirm-overlay hidden">
+    <div class="confirm-modal">
+      <h3 id="confirmDialogTitle">Are you sure?</h3>
+      <p id="confirmDialogMessage" class="muted"></p>
+      <div class="confirm-actions">
+        <button id="confirmDialogCancel" class="btn-plain">Cancel</button>
+        <button id="confirmDialogOk" class="btn btn-danger">Remove</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toastContainer" class="toast-container"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+{
+  "bucketDefaults": {
+    "error": "blocker",
+    "warning": "minor",
+    "deprecation": "minor",
+    "performance": "major"
+  },
+  "codeOverrides": {
+    "CE0555": "critical",
+    "CW0040": "major",
+    "CW9511": "major",
+    "MXP004": "critical",
+    "MXP005": "critical",
+    "MXP007": "major",
+    "MXP011": "minor"
+  },
+  "severityWeights": {
+    "blocker": 10,
+    "critical": 5,
+    "major": 2,
+    "minor": 1
+  }
+}

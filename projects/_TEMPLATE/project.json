@@ -1,0 +1,5 @@
+{
+  "displayName": "My App",
+  "mprPath": "C:\\Users\\MohamedAmineLECHHEB\\mendix\\REPLACE_WITH_FOLDER\\REPLACE_WITH_FILE.mpr",
+  "notes": "Copy this folder to projects/<AppName>/ and fill in displayName + mprPath (the absolute path to that app's .mpr file). Delete this notes field before use."
+}

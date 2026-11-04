@@ -1,0 +1,5 @@
+{
+  "microflow": "^(ACT|SUB|IVK|VAL)_.+",
+  "page": "^.+_(Overview|Detail|New|Edit)$",
+  "entity": "^[A-Z][A-Za-z0-9]*$"
+}
