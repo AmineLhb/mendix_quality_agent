@@ -11,7 +11,7 @@ and it scans it.
 
 Watch the 100-second product walkthrough (1080p, 60 fps, with voiceover):
 
-![Mendix Quality Agent Demo Preview](docs/demo/mendix-quality-agent-preview.gif)
+https://github.com/user-attachments/assets/bc40a071-070c-4332-868f-ac753badbbf0
 
 - Direct video file: [docs/demo/mendix-quality-agent-demo.mp4](docs/demo/mendix-quality-agent-demo.mp4)
 
