@@ -6,6 +6,15 @@ Runs entirely against a locally-installed Studio Pro's own `mx` command-line too
 Server, App ID, or Personal Access Token needed. Point it at a `.mpr` file on disk
 and it scans it.
 
+
+## Demo Video
+
+Watch the 100-second product walkthrough (1080p, 60 fps, with voiceover):
+
+[![Watch Mendix Quality Agent Demo](docs/screenshots/01-dashboard.png)](https://github.com/AmineLhb/mendix_quality_agent/blob/main/docs/demo/mendix-quality-agent-demo.mp4)
+
+- Direct video file: [docs/demo/mendix-quality-agent-demo.mp4](docs/demo/mendix-quality-agent-demo.mp4)
+
 ## Requirements
 
 - Node.js 20+.
